@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+**/build/
+data/
+*.mv.db
+*.trace.db
+output/
+release-staging/
+.idea/
+*.iml
+.vscode/
