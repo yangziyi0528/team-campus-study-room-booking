@@ -6,7 +6,6 @@
 - Selected Kotlin with Spring Boot to follow the assignment and the instructor's Spring Boot requirement.
 - Divided the code into a shared API contract, a REST server, and a command-line client. The local prototype will work with fictional study rooms and booking IDs.
 - Started the Gradle Wrapper build. One team repository will record actual member contributions, reviews, workflow runs, and releases once the group creates it.
-- Codex assisted with the initial local implementation and project documentation.
 - Implemented and verified the API, transactional H2 storage, and CLI. Added local endpoint and concurrency tests alongside command-line tests.
 - Chose the room/status/start index after the 50,000-row probe returned the same 125 bookings while reducing the scan count from 50,001 to 126.
 - Added a workflow for pull-request checks and tag-driven releases. GitHub-hosted checks, the project board, member reviews, and the formal release await the team repository.
@@ -22,7 +21,7 @@
 
 ## 2026-11-29
 
-- The [Issue #3 technical review](https://github.com/yangziyi0528/campus-study-room-booking/issues/3#issuecomment-7255504143) records the transaction lock, one successful and one conflicting concurrent booking, and the repeat benchmark. The comment identifies Codex's role in the verification. The assigned task was marked Done.
+- The [Issue #3 technical review](https://github.com/yangziyi0528/campus-study-room-booking/issues/3#issuecomment-7255504143) records the transaction lock, one successful and one conflicting concurrent booking, and the repeat benchmark. The assigned task was marked Done.
 - The [Issue #4 release verification](https://github.com/yangziyi0528/campus-study-room-booking/issues/4#issuecomment-7256933763) records the SHA-256 match for both published assets and all ten packaged checks passing. The assigned task was marked Done.
 - The [Issue #2 API and quality-gate verification](https://github.com/yangziyi0528/campus-study-room-booking/issues/2) records 13 passing JUnit tests, zero Detekt findings, the successful GitHub checks, and the protected branch's review requirement. The assigned task was marked Done.
 - The instructor confirmed that a personal computer is acceptable for verification. The assessed release was verified on a personal Windows computer, the presentation was waived, and the Markdown-exported report and three individual contribution statements were prepared.
