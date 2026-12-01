@@ -50,6 +50,10 @@ The server locks the room row before checking for overlaps and inserting a reser
 
 Run the repeatable database probe with `.\gradlew.bat :server:benchmark`. See the [API contract](docs/api.md), [performance results](docs/performance.md), [team plan](docs/team-plan.md), [project record](docs/project-record.md), and [repository setup](docs/repository-setup.md).
 
+## Team assignment report
+
+[Download the final team assignment report (PDF)](https://github.com/yangziyi0528/team-campus-study-room-booking/releases/download/v0.1.0/Campus_Study_Room_Booking_Report.pdf). The report accompanies [release v0.1.0](https://github.com/yangziyi0528/team-campus-study-room-booking/releases/tag/v0.1.0).
+
 ## References
 
 - Software Development Tools Continuous Assessment Brief, 2026–2027, Assignment 2.
